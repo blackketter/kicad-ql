@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- the "i": a magnifying glass, ring as the dot and handle as the stem -->
+  <circle cx="745" cy="352" r="92" fill="none" stroke="#FF8A1F" stroke-width="38"/>
+  <rect x="725" y="455" width="40" height="60" fill="#FF8A1F"/>
+  <rect x="702" y="495" width="86" height="295" rx="34" fill="#F4F6F8"/>
+</svg>

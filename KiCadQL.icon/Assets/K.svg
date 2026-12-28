@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- "K" as PCB traces with a pad at each end -->
+  <g fill="none" stroke="#F4F6F8">
+    <g stroke-width="42">
+      <circle cx="245" cy="300" r="46"/>
+      <circle cx="245" cy="725" r="46"/>
+      <circle cx="520" cy="300" r="46"/>
+      <circle cx="545" cy="725" r="46"/>
+    </g>
+    <g stroke-width="76">
+      <path d="M245 355V670"/>
+      <path d="M481 339L245 575"/>
+      <path d="M320 500L512 692"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- glass and highlight inside the ring -->
+  <circle cx="745" cy="352" r="76" fill="#CFEBFF" fill-opacity="0.45"/>
+  <path d="M699 342A48 48 0 0 1 739 304" fill="none" stroke="#FFFFFF" stroke-width="15" stroke-linecap="round"/>
+</svg>
